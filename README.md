@@ -2,7 +2,7 @@
 
 [中文版本 / Chinese Version](README_zh.md)
 
-A conversational AI agent built with LangGraph that demonstrates function calling capabilities using Alibaba's Qwen language model. The agent can execute various tools while maintaining a conversational flow and features a unique personality mode inspired by Professor Snape from Harry Potter.
+A conversational AI agent built with LangGraph that demonstrates function calling capabilities using Alibaba's Qwen language model. The agent can execute various tools while maintaining a conversational flow.
 
 ## Features
 
@@ -17,11 +17,9 @@ A conversational AI agent built with LangGraph that demonstrates function callin
 
 The agent follows a graph-based architecture with two main nodes:
 
-```
-START → LLM → [Tool Needed?] → Call Tool → LLM → END
-                     ↓
-                    END
-```
+<div align="center">
+  <img src="agent_function_calling.png" alt="Agent Function Calling Architecture" width="800"/>
+</div>
 
 ### Components
 
